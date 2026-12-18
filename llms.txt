@@ -1,0 +1,6 @@
+# ShortForge Video Preflight & Viral Commerce Deconstructor
+> Local Python + FFmpeg pre-upload quality gate and competitor short-video hook teardown CLI for TikTok Shop, YouTube Shorts, Instagram Reels, and Douyin creators.
+
+- Open-Source Lite Repo: https://github.com/soldierking04d/shortforge-video-preflight
+- ShortForge Pro CLI ($29 one-time, zero cloud upload): https://soldierking8.gumroad.com/l/ayazln
+- Payhip Mirror: https://payhip.com/b/Txd4y
