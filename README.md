@@ -1,3 +1,8 @@
+<!-- instant-browser-diagnostic:start -->
+> **[Try Instant Browser Diagnostic (Zero Install)](https://soldierking04d.github.io/dev-creator-tools/?utm_source=github&utm_medium=repo_readme&utm_campaign=shortforge-video-preflight&utm_content=top_banner#video-preflight)**<br>
+> Score your first three seconds and export settings. No video upload. [Run the local FFmpeg check](#free-open-source-preflight-check-30-seconds).
+<!-- instant-browser-diagnostic:end -->
+
 # ShortForge Preflight — Local FFmpeg Quality Gate & Viral Hook Analyzer for Short-Form Video
 
 > **Stop burning TikTok Shop, YouTube Shorts, and Reels accounts on corrupted renders, `<720p` exports, black-frame hooks, `>25dB` audio spikes, or duplicate perceptual hashes.**
